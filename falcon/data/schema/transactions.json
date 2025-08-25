@@ -1,0 +1,191 @@
+{
+  "transaction_schema": {
+    "fields": [
+      {
+        "name": "Time",
+        "type": "float",
+        "description": "Number of seconds elapsed between this transaction and the first transaction in the dataset"
+      },
+      {
+        "name": "V1",
+        "type": "float",
+        "description": "PCA transformed feature 1"
+      },
+      {
+        "name": "V2",
+        "type": "float",
+        "description": "PCA transformed feature 2"
+      },
+      {
+        "name": "V3",
+        "type": "float",
+        "description": "PCA transformed feature 3"
+      },
+      {
+        "name": "V4",
+        "type": "float",
+        "description": "PCA transformed feature 4"
+      },
+      {
+        "name": "V5",
+        "type": "float",
+        "description": "PCA transformed feature 5"
+      },
+      {
+        "name": "V6",
+        "type": "float",
+        "description": "PCA transformed feature 6"
+      },
+      {
+        "name": "V7",
+        "type": "float",
+        "description": "PCA transformed feature 7"
+      },
+      {
+        "name": "V8",
+        "type": "float",
+        "description": "PCA transformed feature 8"
+      },
+      {
+        "name": "V9",
+        "type": "float",
+        "description": "PCA transformed feature 9"
+      },
+      {
+        "name": "V10",
+        "type": "float",
+        "description": "PCA transformed feature 10"
+      },
+      {
+        "name": "V11",
+        "type": "float",
+        "description": "PCA transformed feature 11"
+      },
+      {
+        "name": "V12",
+        "type": "float",
+        "description": "PCA transformed feature 12"
+      },
+      {
+        "name": "V13",
+        "type": "float",
+        "description": "PCA transformed feature 13"
+      },
+      {
+        "name": "V14",
+        "type": "float",
+        "description": "PCA transformed feature 14"
+      },
+      {
+        "name": "V15",
+        "type": "float",
+        "description": "PCA transformed feature 15"
+      },
+      {
+        "name": "V16",
+        "type": "float",
+        "description": "PCA transformed feature 16"
+      },
+      {
+        "name": "V17",
+        "type": "float",
+        "description": "PCA transformed feature 17"
+      },
+      {
+        "name": "V18",
+        "type": "float",
+        "description": "PCA transformed feature 18"
+      },
+      {
+        "name": "V19",
+        "type": "float",
+        "description": "PCA transformed feature 19"
+      },
+      {
+        "name": "V20",
+        "type": "float",
+        "description": "PCA transformed feature 20"
+      },
+      {
+        "name": "V21",
+        "type": "float",
+        "description": "PCA transformed feature 21"
+      },
+      {
+        "name": "V22",
+        "type": "float",
+        "description": "PCA transformed feature 22"
+      },
+      {
+        "name": "V23",
+        "type": "float",
+        "description": "PCA transformed feature 23"
+      },
+      {
+        "name": "V24",
+        "type": "float",
+        "description": "PCA transformed feature 24"
+      },
+      {
+        "name": "V25",
+        "type": "float",
+        "description": "PCA transformed feature 25"
+      },
+      {
+        "name": "V26",
+        "type": "float",
+        "description": "PCA transformed feature 26"
+      },
+      {
+        "name": "V27",
+        "type": "float",
+        "description": "PCA transformed feature 27"
+      },
+      {
+        "name": "V28",
+        "type": "float",
+        "description": "PCA transformed feature 28"
+      },
+      {
+        "name": "Amount",
+        "type": "float",
+        "description": "Transaction amount"
+      },
+      {
+        "name": "Class",
+        "type": "integer",
+        "description": "1 for fraudulent transactions, 0 otherwise"
+      }
+    ],
+    "feature_engineering": {
+      "derived_features": [
+        {
+          "name": "hour_of_day",
+          "type": "integer",
+          "description": "Hour of day derived from Time field"
+        },
+        {
+          "name": "day_of_week",
+          "type": "integer",
+          "description": "Day of week derived from Time field"
+        },
+        {
+          "name": "amount_log",
+          "type": "float",
+          "description": "Log-transformed amount"
+        },
+        {
+          "name": "amount_binned",
+          "type": "integer",
+          "description": "Amount binned into categories"
+        }
+      ]
+    },
+    "validation_rules": {
+      "amount_range": [0.0, 25691.16],
+      "time_range": [0.0, 172792.0],
+      "required_fields": ["Time", "Amount", "Class"],
+      "pca_features_range": [-73.0, 120.0]
+    }
+  }
+}
